@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Netflix Homepage Clone</title>
+<meta name="description" content="A front-end only Netflix homepage clone built with HTML, CSS, and JavaScript for portfolio purposes." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-left">
+      <a href="#" class="logo">NETFLIX<span>CLONE</span></a>
+
+      <!-- Desktop nav links -->
+      <nav class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#rows">TV Shows</a>
+        <a href="#rows">Movies</a>
+        <a href="#rows">New &amp; Popular</a>
+        <a href="#rows">My List</a>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <button class="icon-btn search-btn" aria-label="Search">🔍</button>
+      <span class="kids-link">Kids</span>
+      <button class="icon-btn bell-btn" aria-label="Notifications">🔔</button>
+      <div class="profile-menu">
+        <div class="profile-avatar">🦁</div>
+        <span class="caret">▾</span>
+      </div>
+
+      <!-- Hamburger (mobile only) -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile slide-out menu -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#" class="active">Home</a>
+    <a href="#rows">TV Shows</a>
+    <a href="#rows">Movies</a>
+    <a href="#rows">New &amp; Popular</a>
+    <a href="#rows">My List</a>
+    <hr>
+    <a href="#">Kids</a>
+    <a href="#">Account</a>
+    <a href="#">Help Centre</a>
+  </nav>
+  <div class="mobile-menu-backdrop" id="menuBackdrop"></div>
+
+  <!-- ============ HERO BANNER ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-fade"></div>
+
+    <div class="hero-content">
+      <p class="hero-original">CLONE ORIGINAL</p>
+      <h1 class="hero-title">Featured Original</h1>
+      <p class="hero-meta"><span>2026</span> · <span>16+</span> · <span>3 Seasons</span> · <span class="hd-tag">HD</span></p>
+      <p class="hero-desc">
+        A fictional showcase title used purely to demonstrate the hero banner layout,
+        gradient artwork, and call-to-action buttons of this portfolio project.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn btn-play" onclick="alert('This is a portfolio demo — no video is attached.')">▶ Play</button>
+        <button class="btn btn-info" onclick="alert('More info would appear here in a full build.')">ⓘ More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MOVIE ROWS ============ -->
+  <main id="rows" class="rows-wrapper">
+
+    <div class="row" data-row="trending">
+      <h2 class="row-title">Trending Now</h2>
+      <div class="row-track-wrap">
+        <button class="row-arrow left" data-dir="-1">&#10094;</button>
+        <div class="row-track"></div>
+        <button class="row-arrow right" data-dir="1">&#10095;</button>
+      </div>
+    </div>
+
+    <div class="row" data-row="popular">
+      <h2 class="row-title">Popular on Netflix Clone</h2>
+      <div class="row-track-wrap">
+        <button class="row-arrow left" data-dir="-1">&#10094;</button>
+        <div class="row-track"></div>
+        <button class="row-arrow right" data-dir="1">&#10095;</button>
+      </div>
+    </div>
+
+    <div class="row" data-row="new">
+      <h2 class="row-title">New Releases</h2>
+      <div class="row-track-wrap">
+        <button class="row-arrow left" data-dir="-1">&#10094;</button>
+        <div class="row-track"></div>
+        <button class="row-arrow right" data-dir="1">&#10095;</button>
+      </div>
+    </div>
+
+    <div class="row" data-row="picks">
+      <h2 class="row-title">Top Picks For You</h2>
+      <div class="row-track-wrap">
+        <button class="row-arrow left" data-dir="-1">&#10094;</button>
+        <div class="row-track"></div>
+        <button class="row-arrow right" data-dir="1">&#10095;</button>
+      </div>
+    </div>
+
+    <div class="row" data-row="continue">
+      <h2 class="row-title">Continue Watching</h2>
+      <div class="row-track-wrap">
+        <button class="row-arrow left" data-dir="-1">&#10094;</button>
+        <div class="row-track"></div>
+        <button class="row-arrow right" data-dir="1">&#10095;</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer-contact">Questions? Contact us (demo only)</p>
+
+    <div class="footer-links">
+      <a href="#">FAQ</a>
+      <a href="#">Help Centre</a>
+      <a href="#">Account</a>
+      <a href="#">Media Centre</a>
+      <a href="#">Investor Relations</a>
+      <a href="#">Jobs</a>
+      <a href="#">Ways to Watch</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookie Preferences</a>
+      <a href="#">Corporate Information</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Speed Test</a>
+      <a href="#">Legal Notices</a>
+    </div>
+
+    <select class="lang-select">
+      <option>English</option>
+      <option>Español</option>
+    </select>
+
+    <p class="footer-note">
+      This is an independent, non-commercial portfolio project built for learning purposes.
+      It is not affiliated with, endorsed by, or connected to Netflix, Inc. "NETFLIX" is a
+      registered trademark of Netflix, Inc. All poster artwork on this page is generated
+      placeholder art with no real titles, logos, or copyrighted images.
+    </p>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
